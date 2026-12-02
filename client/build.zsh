@@ -5,6 +5,7 @@
 # Requires Xcode or Command Line Tools (xcrun, swiftc, metal).
 
 set -euo pipefail
+cd "$(dirname "$0")"
 
 APP_NAME="GrayScottMetal"
 BUNDLE_ID="com.makarov.grayscottmetal"

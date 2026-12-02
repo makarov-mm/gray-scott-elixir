@@ -5,6 +5,7 @@
 # Requires Elixir (brew install elixir).
 
 set -euo pipefail
+cd "$(dirname "$0")"
 
 mkdir -p ebin
 elixirc -o ebin ./*.ex
